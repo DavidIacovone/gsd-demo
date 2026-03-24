@@ -13,7 +13,7 @@ Build a personal todo app in two focused phases. Phase 1 delivers the full funct
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Functional Core** - Full todo management with due dates, priorities, and local persistence (completed 2026-03-24)
-- [ ] **Phase 2: Design & Polish** - Bold colorful UI, satisfying interactions, and mobile responsiveness
+- [x] **Phase 2: Design & Polish** - Bold colorful UI, satisfying interactions, and mobile responsiveness (completed 2026-03-24)
 
 ## Phase Details
 
@@ -44,11 +44,11 @@ Plans:
   1. The UI uses strong colors, bold typography, and clear visual hierarchy that makes the app feel distinct
   2. Completing a todo triggers a satisfying visual animation; transitions between states feel smooth
   3. The app is fully usable on a mobile screen without horizontal scrolling or broken layouts
-**Plans:** 1/2 plans executed
+**Plans:** 2/2 plans complete
 
 Plans:
 - [x] 02-01-PLAN.md — Design system (@theme tokens, Google Font, motion install) and bold dark theme restyle of all components with mobile responsiveness
-- [ ] 02-02-PLAN.md — AnimatePresence list animations, completion pop, and human visual verification
+- [x] 02-02-PLAN.md — AnimatePresence list animations, completion pop, and human visual verification
 
 **UI hint**: yes
 
@@ -60,4 +60,4 @@ Phases execute in numeric order: 1 → 2
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Functional Core | 3/3 | Complete   | 2026-03-24 |
-| 2. Design & Polish | 1/2 | In Progress|  |
+| 2. Design & Polish | 2/2 | Complete   | 2026-03-24 |
