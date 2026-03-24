@@ -11,7 +11,7 @@ export function TodoList({ todos, onToggle, onDelete }: TodoListProps) {
   if (todos.length === 0) {
     return (
       <div className="text-center py-12">
-        <p className="text-gray-400 text-lg">No todos yet. Add one above!</p>
+        <p className="text-white/30 text-lg">No todos yet. Add one above!</p>
       </div>
     )
   }

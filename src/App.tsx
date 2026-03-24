@@ -25,11 +25,15 @@ function App() {
   ]
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      <div className="max-w-2xl mx-auto px-4 py-8">
+    <div className="bg-brand-bg min-h-screen">
+      <div className="max-w-2xl mx-auto px-4 py-6 sm:py-10">
         <header className="mb-8">
-          <h1 className="text-3xl font-bold text-purple-600">Fandom Todo</h1>
-          <p className="text-gray-500 mt-1">{todos.length} todo{todos.length !== 1 ? 's' : ''}</p>
+          <h1 className="font-display text-4xl sm:text-5xl font-extrabold text-white">
+            <span className="bg-gradient-to-r from-brand-purple-light to-brand-pink bg-clip-text text-transparent">
+              Fandom Todo
+            </span>
+          </h1>
+          <p className="text-white/50 mt-1">{todos.length} todo{todos.length !== 1 ? 's' : ''}</p>
         </header>
 
         <div className="mb-6">
@@ -37,15 +41,15 @@ function App() {
         </div>
 
         {/* View filter tabs — DATE-03 */}
-        <div className="flex gap-1 mb-4 bg-gray-100 rounded-lg p-1 w-fit">
+        <div className="flex gap-1 mb-4 bg-white/5 border border-white/10 rounded-lg p-1 w-fit">
           {VIEW_TABS.map(tab => (
             <button
               key={tab.key}
               onClick={() => setView(tab.key)}
               className={`px-4 py-1.5 rounded-md text-sm font-medium transition-colors ${
                 view === tab.key
-                  ? 'bg-white text-purple-600 shadow-sm'
-                  : 'text-gray-500 hover:text-gray-700'
+                  ? 'bg-brand-purple text-white shadow-lg'
+                  : 'text-white/50 hover:text-white/80'
               }`}
             >
               {tab.label}

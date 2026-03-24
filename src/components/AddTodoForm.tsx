@@ -6,9 +6,9 @@ interface AddTodoFormProps {
 }
 
 const PRIORITY_CONFIG: { value: Priority; label: string; activeClasses: string }[] = [
-  { value: 'high', label: 'High', activeClasses: 'bg-red-500 text-white' },
-  { value: 'medium', label: 'Med', activeClasses: 'bg-yellow-500 text-white' },
-  { value: 'low', label: 'Low', activeClasses: 'bg-green-500 text-white' },
+  { value: 'high', label: 'High', activeClasses: 'bg-priority-high text-white' },
+  { value: 'medium', label: 'Med', activeClasses: 'bg-priority-medium text-white' },
+  { value: 'low', label: 'Low', activeClasses: 'bg-priority-low text-white' },
 ]
 
 export function AddTodoForm({ onAdd }: AddTodoFormProps) {
@@ -34,12 +34,12 @@ export function AddTodoForm({ onAdd }: AddTodoFormProps) {
           value={title}
           onChange={e => setTitle(e.target.value)}
           placeholder="What needs to be done?"
-          className="flex-1 px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent text-base"
+          className="flex-1 px-4 py-3 rounded-xl border border-white/10 bg-white/8 text-white placeholder-white/30 focus:outline-none focus:ring-2 focus:ring-brand-purple focus:border-transparent text-base font-display"
         />
         <button
           type="submit"
           disabled={!title.trim()}
-          className="px-6 py-3 bg-purple-600 text-white font-semibold rounded-xl hover:bg-purple-700 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+          className="px-6 py-3 bg-brand-purple hover:bg-brand-purple-light text-white font-semibold rounded-xl disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
           Add
         </button>
@@ -48,7 +48,7 @@ export function AddTodoForm({ onAdd }: AddTodoFormProps) {
       <div className="flex items-center gap-4 flex-wrap">
         {/* Priority selector */}
         <div className="flex items-center gap-1">
-          <span className="text-sm text-gray-500 mr-1">Priority:</span>
+          <span className="text-sm text-white/40 mr-1">Priority:</span>
           {PRIORITY_CONFIG.map(p => (
             <button
               key={p.value}
@@ -57,7 +57,7 @@ export function AddTodoForm({ onAdd }: AddTodoFormProps) {
               className={`px-3 py-1 rounded-full text-xs font-semibold transition-colors ${
                 priority === p.value
                   ? p.activeClasses
-                  : 'bg-gray-100 text-gray-500 hover:bg-gray-200'
+                  : 'bg-white/8 text-white/50 hover:bg-white/15'
               }`}
             >
               {p.label}
@@ -67,18 +67,18 @@ export function AddTodoForm({ onAdd }: AddTodoFormProps) {
 
         {/* Date picker */}
         <div className="flex items-center gap-2">
-          <span className="text-sm text-gray-500">Due:</span>
+          <span className="text-sm text-white/40">Due:</span>
           <input
             type="date"
             value={dueDate}
             onChange={e => setDueDate(e.target.value)}
-            className="px-3 py-1 rounded-lg border border-gray-200 text-sm text-gray-700 focus:outline-none focus:ring-2 focus:ring-purple-500"
+            className="px-3 py-1 rounded-lg border border-white/10 bg-white/8 text-sm text-white focus:outline-none focus:ring-2 focus:ring-brand-purple"
           />
           {dueDate && (
             <button
               type="button"
               onClick={() => setDueDate('')}
-              className="text-gray-400 hover:text-gray-600 text-sm"
+              className="text-white/30 hover:text-white/60 text-sm"
             >
               clear
             </button>

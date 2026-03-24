@@ -8,37 +8,37 @@ interface TodoCardProps {
 }
 
 const PRIORITY_COLORS: Record<string, string> = {
-  high: 'bg-red-100 text-red-700',
-  medium: 'bg-yellow-100 text-yellow-700',
-  low: 'bg-green-100 text-green-700',
+  high: 'bg-priority-high/20 text-priority-high',
+  medium: 'bg-priority-medium/20 text-priority-medium',
+  low: 'bg-priority-low/20 text-priority-low',
 }
 
 export function TodoCard({ todo, onToggle, onDelete }: TodoCardProps) {
   const overdue = todo.dueDate && !todo.completed && isOverdue(todo.dueDate)
 
   return (
-    <div className={`rounded-xl p-4 shadow-md bg-white border ${overdue ? 'border-red-300' : 'border-gray-100'} flex items-start gap-3 transition-opacity ${todo.completed ? 'opacity-50' : ''}`}>
+    <div className={`rounded-2xl p-4 bg-white/8 border border-white/10 flex items-start gap-3 transition-all duration-300 hover:bg-white/12 hover:border-white/20 ${overdue ? 'border-priority-high/50' : ''} ${todo.completed ? 'opacity-50' : ''}`}>
       {/* Checkbox */}
       <input
         type="checkbox"
         checked={todo.completed}
         onChange={() => onToggle(todo.id)}
-        className="mt-1 h-5 w-5 rounded accent-purple-600 cursor-pointer flex-shrink-0"
+        className="mt-1 h-5 w-5 rounded accent-brand-purple cursor-pointer flex-shrink-0"
       />
 
       {/* Content area */}
       <div className="flex-1 min-w-0">
-        <p className={`text-base font-medium ${todo.completed ? 'line-through text-gray-400' : 'text-gray-900'}`}>
+        <p className={`text-base font-display font-semibold ${todo.completed ? 'line-through text-white/30' : 'text-white'}`}>
           {todo.title}
         </p>
         <div className="flex items-center gap-2 mt-1 text-sm">
           {/* Priority badge — color-coded per PRIO-02 */}
-          <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${PRIORITY_COLORS[todo.priority] || 'bg-gray-200 text-gray-600'}`}>
+          <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${PRIORITY_COLORS[todo.priority] || 'bg-white/10 text-white/50'}`}>
             {todo.priority}
           </span>
           {/* Due date — red if overdue per DATE-02, formatted for readability */}
           {todo.dueDate && (
-            <span className={`${overdue ? 'text-red-600 font-semibold' : 'text-gray-500'}`}>
+            <span className={`${overdue ? 'text-priority-high font-semibold' : 'text-white/40'}`}>
               {formatDate(todo.dueDate)}
             </span>
           )}
@@ -48,7 +48,7 @@ export function TodoCard({ todo, onToggle, onDelete }: TodoCardProps) {
       {/* Delete button */}
       <button
         onClick={() => onDelete(todo.id)}
-        className="text-gray-400 hover:text-red-500 transition-colors flex-shrink-0 p-1"
+        className="text-white/20 hover:text-priority-high transition-colors flex-shrink-0 min-w-[44px] min-h-[44px] flex items-center justify-center"
         aria-label="Delete todo"
       >
         <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
