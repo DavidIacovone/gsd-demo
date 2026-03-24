@@ -14,14 +14,14 @@
 
 ### Due Dates
 
-- [ ] **DATE-01**: User can set a due date on a todo via a date picker
-- [ ] **DATE-02**: Overdue todos are visually highlighted to stand out
-- [ ] **DATE-03**: User can view todos due today and upcoming (within the week)
+- [x] **DATE-01**: User can set a due date on a todo via a date picker
+- [x] **DATE-02**: Overdue todos are visually highlighted to stand out
+- [x] **DATE-03**: User can view todos due today and upcoming (within the week)
 
 ### Priorities
 
-- [ ] **PRIO-01**: User can assign a priority level (high / medium / low) to a todo
-- [ ] **PRIO-02**: Priority level is displayed as a color-coded visual indicator on each todo
+- [x] **PRIO-01**: User can assign a priority level (high / medium / low) to a todo
+- [x] **PRIO-02**: Priority level is displayed as a color-coded visual indicator on each todo
 
 ### Design
 
@@ -69,11 +69,11 @@
 | TODO-02 | Phase 1 | Complete |
 | TODO-03 | Phase 1 | Complete |
 | TODO-04 | Phase 1 | Complete |
-| DATE-01 | Phase 1 | Pending |
-| DATE-02 | Phase 1 | Pending |
-| DATE-03 | Phase 1 | Pending |
-| PRIO-01 | Phase 1 | Pending |
-| PRIO-02 | Phase 1 | Pending |
+| DATE-01 | Phase 1 | Complete |
+| DATE-02 | Phase 1 | Complete |
+| DATE-03 | Phase 1 | Complete |
+| PRIO-01 | Phase 1 | Complete |
+| PRIO-02 | Phase 1 | Complete |
 | DSGN-01 | Phase 2 | Pending |
 | DSGN-02 | Phase 2 | Pending |
 | DSGN-03 | Phase 2 | Pending |
