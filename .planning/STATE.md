@@ -2,14 +2,14 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: Ready to plan
-stopped_at: Completed 01-03-PLAN.md
-last_updated: "2026-03-24T22:13:18.951Z"
+status: Ready to execute
+stopped_at: Completed 02-01-PLAN.md
+last_updated: "2026-03-24T22:41:16.067Z"
 progress:
   total_phases: 2
   completed_phases: 1
-  total_plans: 3
-  completed_plans: 3
+  total_plans: 5
+  completed_plans: 4
 ---
 
 # Project State
@@ -19,12 +19,12 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-24)
 
 **Core value:** A beautiful, snappy todo app that makes managing daily tasks feel enjoyable rather than tedious.
-**Current focus:** Phase 01 — functional-core
+**Current focus:** Phase 02 — design-polish
 
 ## Current Position
 
-Phase: 2
-Plan: Not started
+Phase: 02 (design-polish) — EXECUTING
+Plan: 2 of 2
 
 ## Performance Metrics
 
@@ -49,6 +49,7 @@ Plan: Not started
 | Phase 01 P01 | 5 | 2 tasks | 8 files |
 | Phase 01 P02 | 1 minute | 2 tasks | 4 files |
 | Phase 01 P03 | 2 minutes | 3 tasks | 4 files |
+| Phase 02 P01 | 1 | 2 tasks | 7 files |
 
 ## Accumulated Context
 
@@ -65,6 +66,10 @@ Recent decisions affecting current work:
 - [Phase 01]: Priority badge and due date use neutral gray in Plan 02 — Plan 03 adds color-coded priority and overdue highlighting per D-02
 - [Phase 01]: Native HTML date input for date picker — no third-party library, keeps bundle lean
 - [Phase 01]: Date comparison uses local midnight anchor to avoid UTC timezone offset issues
+- [Phase 02]: Dark-mode design direction chosen for bold/colorful UI: near-black purple bg + vibrant oklch accent colors
+- [Phase 02]: oklch() color functions used for all brand tokens: perceptually uniform saturation across palette
+- [Phase 02]: Tailwind v4 @theme design system: all design tokens (brand colors, priority tokens, font, keyframes) in src/index.css
+- [Phase 02]: bg-white/8 glassmorphism pattern established for dark-theme cards and inputs
 
 ### Pending Todos
 
@@ -76,6 +81,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-24T22:12:48.433Z
-Stopped at: Completed 01-03-PLAN.md
+Last session: 2026-03-24T22:41:16.065Z
+Stopped at: Completed 02-01-PLAN.md
 Resume file: None

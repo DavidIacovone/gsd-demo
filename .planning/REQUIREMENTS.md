@@ -25,9 +25,9 @@
 
 ### Design
 
-- [ ] **DSGN-01**: UI is bold and colorful with strong visual hierarchy
+- [x] **DSGN-01**: UI is bold and colorful with strong visual hierarchy
 - [ ] **DSGN-02**: Interactions feel satisfying (transitions, completion animations)
-- [ ] **DSGN-03**: App is responsive and usable on mobile screens
+- [x] **DSGN-03**: App is responsive and usable on mobile screens
 
 ### Persistence
 
@@ -74,9 +74,9 @@
 | DATE-03 | Phase 1 | Complete |
 | PRIO-01 | Phase 1 | Complete |
 | PRIO-02 | Phase 1 | Complete |
-| DSGN-01 | Phase 2 | Pending |
+| DSGN-01 | Phase 2 | Complete |
 | DSGN-02 | Phase 2 | Pending |
-| DSGN-03 | Phase 2 | Pending |
+| DSGN-03 | Phase 2 | Complete |
 | STOR-01 | Phase 1 | Complete |
 | STOR-02 | Phase 1 | Complete |
 
