@@ -20,7 +20,7 @@ A beautiful, snappy todo app that makes managing daily tasks feel enjoyable rath
 
 ### Active
 
-- [ ] Bold, colorful UI with strong visual hierarchy and satisfying interactions
+- [x] Bold, colorful UI with strong visual hierarchy and satisfying interactions — Validated in Phase 02: design-polish
 
 ### Out of Scope
 
@@ -46,7 +46,7 @@ A beautiful, snappy todo app that makes managing daily tasks feel enjoyable rath
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
 | Local storage only | Personal use, no server overhead | Confirmed — localStorage via useLocalStorage hook |
-| Bold/colorful design direction | User explicitly requested vibrant, energetic aesthetic | — Pending (Phase 02) |
+| Bold/colorful design direction | User explicitly requested vibrant, energetic aesthetic | Implemented — dark oklch palette, Plus Jakarta Sans, glassmorphic cards, motion animations |
 | Card-based todo layout (D-01) | User chose cards over list rows for visual richness | Implemented — rounded-xl cards with shadow |
 
 ## Evolution
@@ -67,4 +67,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-24 — Phase 01 complete: functional core shipped*
+*Last updated: 2026-03-24 — Phase 02 complete: bold dark design system + motion animations shipped*
