@@ -1,4 +1,5 @@
 import type { Todo } from '../types/todo'
+import { isOverdue, formatDate } from '../utils/dates'
 
 interface TodoCardProps {
   todo: Todo
@@ -6,9 +7,17 @@ interface TodoCardProps {
   onDelete: (id: string) => void
 }
 
+const PRIORITY_COLORS: Record<string, string> = {
+  high: 'bg-red-100 text-red-700',
+  medium: 'bg-yellow-100 text-yellow-700',
+  low: 'bg-green-100 text-green-700',
+}
+
 export function TodoCard({ todo, onToggle, onDelete }: TodoCardProps) {
+  const overdue = todo.dueDate && !todo.completed && isOverdue(todo.dueDate)
+
   return (
-    <div className={`rounded-xl p-4 shadow-md bg-white border border-gray-100 flex items-start gap-3 transition-opacity ${todo.completed ? 'opacity-50' : ''}`}>
+    <div className={`rounded-xl p-4 shadow-md bg-white border ${overdue ? 'border-red-300' : 'border-gray-100'} flex items-start gap-3 transition-opacity ${todo.completed ? 'opacity-50' : ''}`}>
       {/* Checkbox */}
       <input
         type="checkbox"
@@ -23,13 +32,15 @@ export function TodoCard({ todo, onToggle, onDelete }: TodoCardProps) {
           {todo.title}
         </p>
         <div className="flex items-center gap-2 mt-1 text-sm">
-          {/* Priority badge — placeholder styling, Plan 03 will add color coding */}
-          <span className="px-2 py-0.5 rounded-full text-xs font-semibold bg-gray-200 text-gray-600">
+          {/* Priority badge — color-coded per PRIO-02 */}
+          <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${PRIORITY_COLORS[todo.priority] || 'bg-gray-200 text-gray-600'}`}>
             {todo.priority}
           </span>
-          {/* Due date — placeholder, Plan 03 will add overdue highlighting */}
+          {/* Due date — red if overdue per DATE-02, formatted for readability */}
           {todo.dueDate && (
-            <span className="text-gray-500">{todo.dueDate}</span>
+            <span className={`${overdue ? 'text-red-600 font-semibold' : 'text-gray-500'}`}>
+              {formatDate(todo.dueDate)}
+            </span>
           )}
         </div>
       </div>
