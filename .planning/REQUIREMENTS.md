@@ -31,8 +31,8 @@
 
 ### Persistence
 
-- [ ] **STOR-01**: Todos persist across browser refresh via localStorage
-- [ ] **STOR-02**: All todo state (title, due date, priority, completed) is persisted
+- [x] **STOR-01**: Todos persist across browser refresh via localStorage
+- [x] **STOR-02**: All todo state (title, due date, priority, completed) is persisted
 
 ## v2 Requirements
 
@@ -77,8 +77,8 @@
 | DSGN-01 | Phase 2 | Pending |
 | DSGN-02 | Phase 2 | Pending |
 | DSGN-03 | Phase 2 | Pending |
-| STOR-01 | Phase 1 | Pending |
-| STOR-02 | Phase 1 | Pending |
+| STOR-01 | Phase 1 | Complete |
+| STOR-02 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 14 total
