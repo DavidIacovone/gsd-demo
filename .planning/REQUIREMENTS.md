@@ -7,10 +7,10 @@
 
 ### Todos
 
-- [ ] **TODO-01**: User can add a new todo with a title
-- [ ] **TODO-02**: User can mark a todo as complete
-- [ ] **TODO-03**: User can delete a todo permanently
-- [ ] **TODO-04**: Completed todos are visually distinguished from active todos
+- [x] **TODO-01**: User can add a new todo with a title
+- [x] **TODO-02**: User can mark a todo as complete
+- [x] **TODO-03**: User can delete a todo permanently
+- [x] **TODO-04**: Completed todos are visually distinguished from active todos
 
 ### Due Dates
 
@@ -65,10 +65,10 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| TODO-01 | Phase 1 | Pending |
-| TODO-02 | Phase 1 | Pending |
-| TODO-03 | Phase 1 | Pending |
-| TODO-04 | Phase 1 | Pending |
+| TODO-01 | Phase 1 | Complete |
+| TODO-02 | Phase 1 | Complete |
+| TODO-03 | Phase 1 | Complete |
+| TODO-04 | Phase 1 | Complete |
 | DATE-01 | Phase 1 | Pending |
 | DATE-02 | Phase 1 | Pending |
 | DATE-03 | Phase 1 | Pending |

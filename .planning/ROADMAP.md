@@ -27,11 +27,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. User can see todos due today and within the upcoming week
   4. User can assign high / medium / low priority to a todo with a color-coded indicator shown on each card
   5. All todo state (title, due date, priority, completed) survives a browser refresh
-**Plans:** 1/3 plans executed
+**Plans:** 2/3 plans executed
 
 Plans:
 - [x] 01-01-PLAN.md — Project scaffold (Vite + React + Tailwind) and data layer (types, localStorage, useTodos hook)
-- [ ] 01-02-PLAN.md — Todo CRUD UI with card-based layout (add, complete, delete)
+- [x] 01-02-PLAN.md — Todo CRUD UI with card-based layout (add, complete, delete)
 - [ ] 01-03-PLAN.md — Due dates (date picker, overdue highlighting, today/upcoming filter) and priority levels (selector, color-coded badges)
 
 **UI hint**: yes
@@ -54,5 +54,5 @@ Phases execute in numeric order: 1 → 2
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Functional Core | 1/3 | In Progress|  |
+| 1. Functional Core | 2/3 | In Progress|  |
 | 2. Design & Polish | 0/? | Not started | - |
