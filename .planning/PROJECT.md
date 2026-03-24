@@ -12,16 +12,15 @@ A beautiful, snappy todo app that makes managing daily tasks feel enjoyable rath
 
 ### Validated
 
-(None yet — ship to validate)
+- [x] Add, complete, and delete todos — Validated in Phase 01: functional-core
+- [x] Set due dates on todos with overdue highlighting — Validated in Phase 01: functional-core
+- [x] Assign priority levels (high / medium / low) with visual indicators — Validated in Phase 01: functional-core
+- [x] Filter todos by due date (today/upcoming) — Validated in Phase 01: functional-core
+- [x] Persist todos locally (no backend required) — Validated in Phase 01: functional-core
 
 ### Active
 
-- [ ] Add, complete, and delete todos
-- [ ] Set due dates on todos with overdue highlighting
-- [ ] Assign priority levels (high / medium / low) with visual indicators
 - [ ] Bold, colorful UI with strong visual hierarchy and satisfying interactions
-- [ ] Filter or sort todos by priority and due date
-- [ ] Persist todos locally (no backend required)
 
 ### Out of Scope
 
@@ -46,8 +45,9 @@ A beautiful, snappy todo app that makes managing daily tasks feel enjoyable rath
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Local storage only | Personal use, no server overhead | — Pending |
-| Bold/colorful design direction | User explicitly requested vibrant, energetic aesthetic | — Pending |
+| Local storage only | Personal use, no server overhead | Confirmed — localStorage via useLocalStorage hook |
+| Bold/colorful design direction | User explicitly requested vibrant, energetic aesthetic | — Pending (Phase 02) |
+| Card-based todo layout (D-01) | User chose cards over list rows for visual richness | Implemented — rounded-xl cards with shadow |
 
 ## Evolution
 
@@ -67,4 +67,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-24 after initialization*
+*Last updated: 2026-03-24 — Phase 01 complete: functional core shipped*
