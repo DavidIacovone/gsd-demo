@@ -1,3 +1,4 @@
+import { useState, useEffect } from 'react'
 import type { Todo } from '../types/todo'
 import { isOverdue, formatDate } from '../utils/dates'
 
@@ -15,9 +16,18 @@ const PRIORITY_COLORS: Record<string, string> = {
 
 export function TodoCard({ todo, onToggle, onDelete }: TodoCardProps) {
   const overdue = todo.dueDate && !todo.completed && isOverdue(todo.dueDate)
+  const [justCompleted, setJustCompleted] = useState(false)
+
+  useEffect(() => {
+    if (todo.completed) {
+      setJustCompleted(true)
+      const timer = setTimeout(() => setJustCompleted(false), 350)
+      return () => clearTimeout(timer)
+    }
+  }, [todo.completed])
 
   return (
-    <div className={`rounded-2xl p-4 bg-white/8 border border-white/10 flex items-start gap-3 transition-all duration-300 hover:bg-white/12 hover:border-white/20 ${overdue ? 'border-priority-high/50' : ''} ${todo.completed ? 'opacity-50' : ''}`}>
+    <div className={`rounded-2xl p-4 bg-white/8 border border-white/10 flex items-start gap-3 transition-all duration-300 hover:bg-white/12 hover:border-white/20 motion-reduce:animate-none ${overdue ? 'border-priority-high/50' : ''} ${todo.completed ? 'opacity-50' : ''} ${justCompleted ? 'animate-complete' : ''}`}>
       {/* Checkbox */}
       <input
         type="checkbox"
